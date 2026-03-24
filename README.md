@@ -1,6 +1,6 @@
 ### clinic_management
 
-\\A small medical clinic needs software to manage their daily operations. Patients walk in, book appointments with doctors,
+clinic_management
 
 ### Installation
 

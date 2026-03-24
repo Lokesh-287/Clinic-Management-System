@@ -1,7 +1,7 @@
 app_name = "clinic_management"
 app_title = "clinic_management"
-app_publisher = "get examined, receive prescriptions, and pay their bills. The clinic has an admin, a few doctors, receptionists at the front"
-app_description = "\\A small medical clinic needs software to manage their daily operations. Patients walk in, book appointments with doctors,"
+app_publisher = "clinic_management"
+app_description = "clinic_management"
 app_email = "lokeshkrishna383@gmail.com"
 app_license = "mit"
 

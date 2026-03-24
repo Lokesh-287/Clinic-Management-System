@@ -1,9 +1,9 @@
 [project]
 name = "clinic_management"
 authors = [
-    { name = "get examined, receive prescriptions, and pay their bills. The clinic has an admin, a few doctors, receptionists at the front", email = "lokeshkrishna383@gmail.com"}
+    { name = "clinic_management", email = "lokeshkrishna383@gmail.com"}
 ]
-description = "\A small medical clinic needs software to manage their daily operations. Patients walk in, book appointments with doctors,"
+description = "clinic_management"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
